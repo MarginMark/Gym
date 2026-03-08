@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="G Fitness – Premier fitness center in Karumandapam, Tiruchirappalli. Professional training, modern equipment, expert guidance." />
+  <title>G Fitness | Karumandapam, Tiruchirappalli</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏋️</text></svg>" />
+</head>
+<body>
+
+<!-- ===== TOP NOTICE BAR ===== -->
+<div class="topbar">
+  <span>🔔</span>
+  <div class="marquee-text">
+    <span>
+      &nbsp;&nbsp;&nbsp;
+      🏋️ Welcome to G Fitness — Shape Your Body, Shape Your Life!
+      &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+      📅 New Batch Starting: April 1, 2026 – Register Now!
+      &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+      🎉 Summer Special: 3 Months @ ₹2,499 — Limited Slots!
+      &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+      🏖️ Holiday Notice: Gym Closed on April 14 (Tamil New Year) &amp; April 21 (Good Friday)
+      &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+      📞 Contact: 82489 40755
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </span>
+  </div>
+</div>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <div class="logo">
+      <div class="logo-icon">
+        <img src="images/go3.png" alt="G Fitness Logo"
+          style="width:100%;height:100%;object-fit:cover;border-radius:10px;"
+          onerror="this.style.display='none';this.parentElement.textContent='G';" />
+      </div>
+      <div>
+        <div class="logo-text"><span>G</span> Fitness</div>
+        <div class="logo-sub">Karumandapam, Trichy</div>
+      </div>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#timings">Timings</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#membership">Plans</a></li>
+      <li><a href="#payment">Payment</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="tel:+918248940755" class="nav-cta">📞 Call Now</a></li>
+    </ul>
+
+    <div class="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <!-- Dark overlay -->
+  <div style="position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,rgba(0,0,0,0.88) 0%,rgba(0,0,0,0.55) 55%,rgba(0,0,0,0.3) 100%);"></div>
+  <!-- Hero background using actual gym promo image -->
+  <img src="images/go4.png" alt="G Fitness Gym"
+    style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:0;" />
+
+  <div class="container" style="position:relative;z-index:2;">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span>⚡</span> Trichy's Premier Fitness Hub
+      </div>
+
+      <h1>
+        Train Hard.
+        <span class="highlight">Get Stronger.</span>
+        Live Better.
+      </h1>
+
+      <p>
+        G Fitness offers professional fitness training with state-of-the-art equipment,
+        expert coaches, and a motivating community — right in the heart of Karumandapam, Tiruchirappalli.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#membership" class="btn btn-primary">🏋️ Join Now</a>
+        <a href="#gallery" class="btn btn-outline">📸 View Gallery</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-num" data-target="500" data-suffix="+">0+</div>
+          <div class="stat-label">Members</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" data-target="10" data-suffix="+">0+</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" data-target="15" data-suffix="+">0+</div>
+          <div class="stat-label">Programs</div>
+        </div>
+        <div class="stat-item">
+          <div id="gym-status">Checking...</div>
+          <div class="stat-label">Today's Status</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== NOTICE BOARD ===== -->
+<div class="notice-board">
+  <div class="notice-grid">
+    <div class="notice-card">
+      <div class="nc-icon">📅</div>
+      <span class="nc-badge yellow">Upcoming</span>
+      <h3>New Batch</h3>
+      <p>Fresh beginner batch starting <strong>April 1, 2026</strong>. Limited seats — register by March 25 to secure your spot!</p>
+    </div>
+    <div class="notice-card">
+      <div class="nc-icon">🏖️</div>
+      <span class="nc-badge red">Holiday</span>
+      <h3>Gym Closed</h3>
+      <p><strong>Apr 14</strong> – Tamil New Year &nbsp;|&nbsp; <strong>Apr 21</strong> – Good Friday<br>Regular schedule resumes the next working day.</p>
+    </div>
+    <div class="notice-card">
+      <div class="nc-icon">🏆</div>
+      <span class="nc-badge green">Event</span>
+      <h3>Fitness Challenge</h3>
+      <p>Annual Inter-Gym Fitness Championship on <strong>April 28, 2026</strong>. Register before April 20 to participate!</p>
+    </div>
+  </div>
+</div>
+
+<!-- ===== ABOUT / OWNER ===== -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <!-- Owner Photo -->
+      <div class="owner-photo-wrap">
+        <div class="owner-photo">
+          <img src="images/go2.png" alt="G Fitness Owner — Head Trainer"
+            style="width:100%;height:100%;object-fit:cover;object-position:top;" />
+        </div>
+        <div class="exp-badge">
+          <div class="num">10+</div>
+          <div class="lbl">Years in<br>Fitness</div>
+        </div>
+      </div>
+
+      <!-- Owner Info -->
+      <div class="about-content">
+        <span class="about-tag">🏋️ Meet Your Coach</span>
+        <h2>Expert Guidance from a <span style="color:var(--primary)">Certified Professional</span></h2>
+        <p>
+          Welcome to <strong>G Fitness</strong>! I am the founder and head trainer, with over a decade of
+          hands-on experience in fitness training, bodybuilding, and sports nutrition.
+          I am passionate about transforming lives through disciplined fitness.
+        </p>
+        <p>
+          My approach combines scientific training principles with personalized attention —
+          whether you're a beginner stepping into the gym for the first time or an athlete
+          pushing for peak performance. G Fitness is built on dedication, discipline, and results.
+        </p>
+
+        <div class="certifications">
+          <div class="cert-chip">🥇 Certified Personal Trainer</div>
+          <div class="cert-chip">💪 Sports Nutrition Expert</div>
+          <div class="cert-chip">🏋️ Bodybuilding Coach</div>
+          <div class="cert-chip">🏃 Cardio Specialist</div>
+        </div>
+
+        <div class="contact-info">
+          <div class="contact-row">
+            <div class="ci-icon">📞</div>
+            <div>
+              <a href="tel:+918248940755">82489 40755</a>
+            </div>
+          </div>
+          <div class="contact-row">
+            <div class="ci-icon">💬</div>
+            <a href="https://wa.me/918248940755?text=Hi!%20I'm%20interested%20in%20joining%20G%20Fitness.">WhatsApp: 82489 40755</a>
+          </div>
+          <div class="contact-row">
+            <div class="ci-icon">📸</div>
+            <a href="https://www.instagram.com/gym._.fitness007" target="_blank" rel="noopener">@gym._.fitness007</a>
+          </div>
+          <div class="contact-row">
+            <div class="ci-icon">📍</div>
+            <span>Kannika Complex, Dindigul Main Road, Karumandapam, Trichy – 620 001</span>
+          </div>
+          <div class="contact-row">
+            <div class="ci-icon">🕐</div>
+            <span>Morning: 5:30 AM – 9:30 AM &nbsp;|&nbsp; Evening: 4:00 PM – 9:00 PM</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TIMINGS & HOLIDAYS ===== -->
+<section class="timings" id="timings">
+  <div class="container">
+    <h2 class="section-title">Timings &amp; <span>Holidays</span></h2>
+    <p class="section-sub">Plan your workout around our schedule — we're here when you need us.</p>
+
+    <div class="timing-grid">
+      <!-- Schedule Table -->
+      <div class="timing-table-wrap">
+        <table class="timing-table">
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>Morning</th>
+              <th>Evening</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="day">Monday</td>
+              <td class="open">5:30 AM – 9:30 AM</td>
+              <td class="open">4:00 PM – 9:00 PM</td>
+            </tr>
+            <tr>
+              <td class="day">Tuesday</td>
+              <td class="open">5:30 AM – 9:30 AM</td>
+              <td class="open">4:00 PM – 9:00 PM</td>
+            </tr>
+            <tr>
+              <td class="day">Wednesday</td>
+              <td class="open">5:30 AM – 9:30 AM</td>
+              <td class="open">4:00 PM – 9:00 PM</td>
+            </tr>
+            <tr>
+              <td class="day">Thursday</td>
+              <td class="open">5:30 AM – 9:30 AM</td>
+              <td class="open">4:00 PM – 9:00 PM</td>
+            </tr>
+            <tr>
+              <td class="day">Friday</td>
+              <td class="open">5:30 AM – 9:30 AM</td>
+              <td class="open">4:00 PM – 9:00 PM</td>
+            </tr>
+            <tr>
+              <td class="day">Saturday</td>
+              <td class="open">6:00 AM – 10:00 AM</td>
+              <td class="open">4:00 PM – 8:00 PM</td>
+            </tr>
+            <tr>
+              <td class="day">Sunday</td>
+              <td colspan="2" class="closed" style="text-align:center;">🔒 Closed</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Leaves & Holidays -->
+      <div class="leave-card">
+        <div class="leave-header">🏖️ Upcoming Leaves &amp; Holidays — 2026</div>
+        <ul class="leave-list">
+          <li class="leave-item">
+            <span class="leave-name">Pongal (Govt. Holiday)</span>
+            <span class="leave-date">Jan 15</span>
+          </li>
+          <li class="leave-item">
+            <span class="leave-name">Republic Day</span>
+            <span class="leave-date">Jan 26</span>
+          </li>
+          <li class="leave-item">
+            <span class="leave-name">Maha Shivratri</span>
+            <span class="leave-date">Feb 26</span>
+          </li>
+          <li class="leave-item">
+            <span class="leave-name">Tamil New Year</span>
+            <span class="leave-date">Apr 14</span>
+          </li>
+          <li class="leave-item">
+            <span class="leave-name">Good Friday</span>
+            <span class="leave-date">Apr 21</span>
+          </li>
+          <li class="leave-item">
+            <span class="leave-name">Labour Day</span>
+            <span class="leave-date">May 1</span>
+          </li>
+          <li class="leave-item">
+            <span class="leave-name">Independence Day</span>
+            <span class="leave-date">Aug 15</span>
+          </li>
+          <li class="leave-item">
+            <span class="leave-name">Gandhi Jayanti</span>
+            <span class="leave-date">Oct 2</span>
+          </li>
+          <li class="leave-item">
+            <span class="leave-name">Diwali</span>
+            <span class="leave-date">Oct 20</span>
+          </li>
+          <li class="leave-item">
+            <span class="leave-name">Christmas</span>
+            <span class="leave-date">Dec 25</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EVENTS ===== -->
+<section class="events" id="events">
+  <div class="container">
+    <h2 class="section-title">Upcoming <span>Events</span></h2>
+    <p class="section-sub">Stay active, stay connected — join our fitness events and challenges.</p>
+
+    <div class="events-grid">
+      <div class="event-card">
+        <div class="event-img" style="background:linear-gradient(135deg,#1a1200,#2e2000);">
+          🏆
+          <div class="event-date-chip"><span class="day">28</span>APR</div>
+        </div>
+        <div class="event-body">
+          <span class="event-tag">Championship</span>
+          <h3>Annual Fitness Championship 2026</h3>
+          <p>Test your strength, endurance, and power at our biggest event of the year. Open for all members.</p>
+          <div class="event-meta">
+            <div class="event-meta-item">📍 G Fitness, Trichy</div>
+            <div class="event-meta-item">🕘 9:00 AM onwards</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-img" style="background:linear-gradient(135deg,#001a08,#002e10);">
+          🥗
+          <div class="event-date-chip"><span class="day">15</span>APR</div>
+        </div>
+        <div class="event-body">
+          <span class="event-tag">Workshop</span>
+          <h3>Diet &amp; Nutrition Workshop</h3>
+          <p>Free seminar on sports nutrition, meal planning, and supplements — conducted by a certified nutritionist.</p>
+          <div class="event-meta">
+            <div class="event-meta-item">📍 G Fitness Hall</div>
+            <div class="event-meta-item">🕔 4:00 PM – 6:00 PM</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-img" style="background:linear-gradient(135deg,#001520,#00253a);">
+          🧘
+          <div class="event-date-chip"><span class="day">01</span>APR</div>
+        </div>
+        <div class="event-body">
+          <span class="event-tag">New Batch</span>
+          <h3>Beginner Batch — April 2026</h3>
+          <p>New to fitness? Join our structured beginner program designed to ease you into a healthy lifestyle safely.</p>
+          <div class="event-meta">
+            <div class="event-meta-item">📍 G Fitness</div>
+            <div class="event-meta-item">🕕 5:30 AM start</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-img" style="background:linear-gradient(135deg,#100010,#1e001e);">
+          🏃
+          <div class="event-date-chip"><span class="day">10</span>MAY</div>
+        </div>
+        <div class="event-body">
+          <span class="event-tag">Community</span>
+          <h3>Karumandapam 5K Run</h3>
+          <p>Community fun run through Karumandapam. Open to members and the public. Prizes for top finishers!</p>
+          <div class="event-meta">
+            <div class="event-meta-item">📍 Karumandapam</div>
+            <div class="event-meta-item">🕕 6:00 AM sharp</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-img" style="background:linear-gradient(135deg,#1a0800,#2e1200);">
+          💪
+          <div class="event-date-chip"><span class="day">20</span>MAY</div>
+        </div>
+        <div class="event-body">
+          <span class="event-tag">Competition</span>
+          <h3>Bodybuilding Pose Show</h3>
+          <p>Showcase your physique! Internal gym bodybuilding event with categories for men and women.</p>
+          <div class="event-meta">
+            <div class="event-meta-item">📍 G Fitness</div>
+            <div class="event-meta-item">🕔 4:00 PM – 7:00 PM</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-img" style="background:linear-gradient(135deg,#001818,#002a2a);">
+          🥊
+          <div class="event-date-chip"><span class="day">05</span>JUN</div>
+        </div>
+        <div class="event-body">
+          <span class="event-tag">Training</span>
+          <h3>Kickboxing &amp; Cardio Camp</h3>
+          <p>Intensive 3-day kickboxing and cardio boot camp. Perfect for members wanting to push their limits.</p>
+          <div class="event-meta">
+            <div class="event-meta-item">📍 G Fitness</div>
+            <div class="event-meta-item">🕕 5:30 AM – 7:00 AM</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <h2 class="section-title">Our <span>Gallery</span></h2>
+    <p class="section-sub">A glimpse of our world-class facility and vibrant fitness community.</p>
+
+    <div class="gallery-filter">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="facility">Facility</button>
+      <button class="filter-btn" data-filter="training">Training</button>
+      <button class="filter-btn" data-filter="team">Team</button>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item" data-category="facility">
+        <img src="images/go1.webp" alt="G Fitness Gym Floor" />
+        <div class="gallery-overlay">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="training">
+        <img src="images/go2.png" alt="Head Trainer" />
+        <div class="gallery-overlay">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+        </div>
+      </div>
+
+      <!-- Large featured (spans 2x2) -->
+      <div class="gallery-item" data-category="team">
+        <img src="images/go4.png" alt="G Fitness Team" />
+        <div class="gallery-overlay">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="team">
+        <img src="images/go3.png" alt="G Fitness Logo & Trainer" />
+        <div class="gallery-overlay">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="facility">
+        <img src="images/go1.webp" alt="Gym Equipment" style="object-position:right;" />
+        <div class="gallery-overlay">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="training">
+        <img src="images/g1.jpg" alt="Training Session"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+        <div class="gallery-placeholder" style="display:none;">💪<span>Add Photo</span></div>
+        <div class="gallery-overlay">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="facility">
+        <img src="images/g2.jpg" alt="Gym Facility"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+        <div class="gallery-placeholder" style="display:none;">🏟️<span>Add Photo</span></div>
+        <div class="gallery-overlay">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="training">
+        <img src="images/g3.jpg" alt="Fitness Training"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+        <div class="gallery-placeholder" style="display:none;">🏃<span>Add Photo</span></div>
+        <div class="gallery-overlay">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.95);z-index:9000;align-items:center;justify-content:center;cursor:zoom-out;">
+  <img id="lightbox-img" src="" alt="Gallery" style="max-width:90vw;max-height:90vh;border-radius:10px;object-fit:contain;" />
+</div>
+
+<!-- ===== MEMBERSHIP PLANS ===== -->
+<section class="membership" id="membership">
+  <div class="container">
+    <h2 class="section-title">Membership <span>Plans</span></h2>
+    <p class="section-sub">Flexible plans to suit every fitness goal and budget.</p>
+
+    <div class="plans-grid">
+      <div class="plan-card">
+        <div class="plan-name">Monthly</div>
+        <div class="plan-price">
+          <span class="currency">₹</span>
+          <span class="amount">999</span>
+          <span class="period"> / month</span>
+        </div>
+        <div class="plan-desc">Great for beginners getting started</div>
+        <ul class="plan-features">
+          <li>Full Gym Access</li>
+          <li>Basic Equipment Usage</li>
+          <li>Morning &amp; Evening Batches</li>
+          <li>Locker Facility</li>
+          <li>Fitness Assessment</li>
+        </ul>
+        <a href="#payment" class="btn btn-outline plan-btn">Get Started</a>
+      </div>
+
+      <div class="plan-card featured">
+        <div class="plan-name">Quarterly</div>
+        <div class="plan-price">
+          <span class="currency">₹</span>
+          <span class="amount">2,499</span>
+          <span class="period"> / 3 months</span>
+        </div>
+        <div class="plan-desc">Best value — save ₹500 vs monthly</div>
+        <ul class="plan-features">
+          <li>Full Gym Access</li>
+          <li>All Equipment</li>
+          <li>Personal Training (2x/week)</li>
+          <li>Diet Consultation</li>
+          <li>Locker + Shower</li>
+          <li>Progress Tracking</li>
+        </ul>
+        <a href="#payment" class="btn btn-primary plan-btn">Join Now</a>
+      </div>
+
+      <div class="plan-card">
+        <div class="plan-name">Annual</div>
+        <div class="plan-price">
+          <span class="currency">₹</span>
+          <span class="amount">7,999</span>
+          <span class="period"> / year</span>
+        </div>
+        <div class="plan-desc">Maximum savings for the committed</div>
+        <ul class="plan-features">
+          <li>Unlimited Gym Access</li>
+          <li>All Equipment</li>
+          <li>Personal Training (4x/week)</li>
+          <li>Monthly Diet Plans</li>
+          <li>Premium Locker</li>
+          <li>Guest Pass (2/month)</li>
+          <li>Free Event Entry</li>
+        </ul>
+        <a href="#payment" class="btn btn-outline plan-btn">Get Annual</a>
+      </div>
+    </div>
+
+    <p style="text-align:center;color:var(--gray);font-size:0.85rem;margin-top:24px;">
+      💡 Student discount available with ID. &nbsp;|&nbsp; 👨‍👩‍👧 Family packages available on request.
+    </p>
+  </div>
+</section>
+
+<!-- ===== PAYMENT ===== -->
+<section class="payment" id="payment">
+  <div class="container">
+    <h2 class="section-title">Easy <span>Payment</span></h2>
+    <p class="section-sub">Pay securely via UPI, phone transfer, or cash — whichever is convenient for you.</p>
+
+    <div class="payment-grid">
+      <div>
+        <div class="payment-info">
+          <h2>Multiple Payment <span style="color:var(--primary)">Options</span></h2>
+          <p>
+            We accept UPI payments, PhonePe / Google Pay to mobile number, and cash.
+            Always ask for a receipt after payment.
+          </p>
+        </div>
+
+        <div class="payment-methods">
+          <!-- UPI -->
+          <div class="payment-method">
+            <div class="pm-icon upi" style="font-size:1.5rem;">🔗</div>
+            <div class="pm-details">
+              <h4>UPI Payment</h4>
+              <div class="pm-id">8248940755@upi</div>
+              <p>Google Pay, PhonePe, Paytm, BHIM &amp; all UPI apps</p>
+            </div>
+            <button class="pm-copy" onclick="copyUPI('8248940755@upi')">Copy</button>
+          </div>
+
+          <!-- PhonePe / GPay -->
+          <div class="payment-method">
+            <div class="pm-icon phone" style="font-size:1.5rem;">📱</div>
+            <div class="pm-details">
+              <h4>PhonePe / Google Pay</h4>
+              <div class="pm-id">82489 40755</div>
+              <p>Send directly to mobile number via any payment app</p>
+            </div>
+            <button class="pm-copy" onclick="copyUPI('8248940755')">Copy</button>
+          </div>
+
+          <!-- WhatsApp Pay -->
+          <div class="payment-method">
+            <div class="pm-icon" style="background:rgba(39,174,96,0.15);font-size:1.5rem;">💬</div>
+            <div class="pm-details">
+              <h4>WhatsApp Pay</h4>
+              <div class="pm-id">82489 40755</div>
+              <p>Pay directly via WhatsApp Pay to this number</p>
+            </div>
+            <a href="https://wa.me/918248940755?text=Hi!%20I%20want%20to%20pay%20for%20G%20Fitness%20membership."
+               class="pm-copy" style="text-decoration:none;white-space:nowrap;">Chat</a>
+          </div>
+
+          <!-- Cash -->
+          <div class="payment-method">
+            <div class="pm-icon cash" style="font-size:1.5rem;">💵</div>
+            <div class="pm-details">
+              <h4>Cash at Counter</h4>
+              <p>Pay directly at the gym counter.<br>
+              <span style="color:var(--gray);font-size:0.8rem;">Kannika Complex, Dindigul Main Rd, Karumandapam</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- QR Code -->
+      <div class="payment-qr-wrap">
+        <div class="qr-card">
+          <!-- Replace the SVG below with your actual UPI QR image:
+               <img src="images/upi-qr.png" alt="UPI QR Code" style="width:200px;height:200px;object-fit:contain;" /> -->
+          <div class="qr-img">
+            <svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="10" y="10" width="50" height="50" rx="4" fill="none" stroke="#333" stroke-width="5"/>
+              <rect x="18" y="18" width="34" height="34" rx="2" fill="#333"/>
+              <rect x="120" y="10" width="50" height="50" rx="4" fill="none" stroke="#333" stroke-width="5"/>
+              <rect x="128" y="18" width="34" height="34" rx="2" fill="#333"/>
+              <rect x="10" y="120" width="50" height="50" rx="4" fill="none" stroke="#333" stroke-width="5"/>
+              <rect x="18" y="128" width="34" height="34" rx="2" fill="#333"/>
+              <rect x="70" y="10" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="82" y="10" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="70" y="22" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="94" y="10" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="94" y="22" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="70" y="34" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="82" y="34" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="70" y="46" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="94" y="46" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="10" y="70" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="22" y="70" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="34" y="70" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="46" y="70" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="58" y="70" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="70" y="70" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="82" y="70" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="94" y="82" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="106" y="70" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="118" y="70" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="130" y="70" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="142" y="70" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="154" y="70" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="10" y="82" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="34" y="82" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="58" y="82" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="70" y="82" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="82" y="82" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="106" y="82" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="130" y="82" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="154" y="82" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="10" y="94" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="22" y="94" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="46" y="94" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="70" y="94" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="118" y="94" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="142" y="94" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="70" y="120" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="82" y="120" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="94" y="120" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="106" y="120" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="118" y="120" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="130" y="120" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="70" y="132" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="94" y="132" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="118" y="132" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="142" y="132" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="154" y="120" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="154" y="132" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="154" y="144" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="142" y="144" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="70" y="144" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="82" y="144" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="70" y="156" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="94" y="156" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="118" y="156" width="8" height="8" rx="1" fill="#333"/>
+              <rect x="154" y="156" width="8" height="8" rx="1" fill="#333"/>
+              <!-- G center -->
+              <rect x="76" y="76" width="28" height="28" rx="4" fill="#e8b400"/>
+              <text x="90" y="93" font-family="Arial" font-weight="900" font-size="12" fill="#0d0d0d" text-anchor="middle">G</text>
+            </svg>
+          </div>
+          <div style="font-size:0.72rem;color:#999;margin-bottom:4px;">Scan to Pay via Any UPI App</div>
+          <div class="qr-label">G Fitness — UPI</div>
+          <div class="qr-upi">8248940755@upi</div>
+          <div style="font-size:0.7rem;color:#aaa;margin-top:8px;">Google Pay · PhonePe · Paytm · BHIM</div>
+        </div>
+
+        <div class="scan-note">
+          📲 Scan with any UPI app to pay instantly<br>
+          <span style="color:var(--gray);font-size:0.78rem;">Replace QR with your actual UPI QR image</span>
+        </div>
+
+        <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+          <a href="upi://pay?pa=8248940755@upi&pn=GFitness&tn=Gym+Membership+Fee"
+             style="background:var(--dark2);border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px 20px;font-size:0.82rem;font-weight:700;display:flex;flex-direction:column;align-items:center;gap:4px;color:var(--light);">
+            <span style="font-size:1.5rem;">🔗</span>
+            Pay via UPI App
+          </a>
+          <a href="tel:+918248940755"
+             style="background:var(--dark2);border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px 20px;font-size:0.82rem;font-weight:700;display:flex;flex-direction:column;align-items:center;gap:4px;color:var(--light);">
+            <span style="font-size:1.5rem;">📞</span>
+            Call to Confirm
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact" id="contact">
+  <div class="container">
+    <h2 class="section-title">Get In <span>Touch</span></h2>
+    <p class="section-sub">We're here to help you start your fitness journey. Reach us anytime.</p>
+
+    <div class="contact-grid">
+      <div class="contact-cards">
+        <div class="contact-card">
+          <div class="cc-icon">📍</div>
+          <div class="cc-body">
+            <h4>Address</h4>
+            <p>Kannika Complex, Dindigul Main Road,<br>
+            Karumandapam, Tiruchirappalli,<br>
+            Tamil Nadu – 620 001</p>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="cc-icon">📞</div>
+          <div class="cc-body">
+            <h4>Phone / WhatsApp</h4>
+            <a href="tel:+918248940755">82489 40755</a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="cc-icon">📸</div>
+          <div class="cc-body">
+            <h4>Instagram</h4>
+            <a href="https://www.instagram.com/gym._.fitness007" target="_blank" rel="noopener">@gym._.fitness007</a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="cc-icon">🕐</div>
+          <div class="cc-body">
+            <h4>Working Hours</h4>
+            <p>
+              Mon–Fri: 5:30 AM – 9:30 AM &amp; 4:00 PM – 9:00 PM<br>
+              Saturday: 6:00 AM – 10:00 AM &amp; 4:00 PM – 8:00 PM<br>
+              Sunday: <span style="color:var(--red);font-weight:600;">Closed</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="cc-icon">💬</div>
+          <div class="cc-body">
+            <h4>WhatsApp Us</h4>
+            <a href="https://wa.me/918248940755?text=Hi!%20I'm%20interested%20in%20joining%20G%20Fitness."
+               style="display:inline-flex;align-items:center;gap:8px;background:var(--green);color:white;padding:10px 20px;border-radius:8px;font-weight:700;font-size:0.9rem;margin-top:4px;">
+              💬 Chat on WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Map -->
+      <div class="map-wrap">
+        <div class="map-placeholder">
+          <div class="map-icon">📍</div>
+          <h3>G Fitness, Karumandapam</h3>
+          <p>Kannika Complex, Dindigul Main Road,<br>Karumandapam, Tiruchirappalli – 620 001</p>
+          <a href="https://maps.google.com/?q=Kannika+Complex+Dindigul+Main+Road+Karumandapam+Tiruchirappalli+Tamil+Nadu+620001"
+             target="_blank" rel="noopener">
+            🗺️ Open in Google Maps
+          </a>
+          <!-- Embed real map by replacing above with:
+          <iframe
+            src="https://maps.google.com/maps?q=Kannika+Complex+Dindigul+Main+Road+Karumandapam+Tiruchirappalli&output=embed"
+            title="G Fitness Location" allowfullscreen loading="lazy">
+          </iframe> -->
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <div class="logo-icon" style="overflow:hidden;padding:0;">
+            <img src="images/go3.png" alt="G Fitness"
+              style="width:100%;height:100%;object-fit:cover;"
+              onerror="this.style.display='none';this.parentElement.style.background='var(--primary)';this.parentElement.textContent='G';" />
+          </div>
+          <div>
+            <div class="logo-text"><span>G</span> Fitness</div>
+            <div class="logo-sub">Karumandapam, Trichy – 620 001</div>
+          </div>
+        </div>
+        <p>
+          G Fitness is Karumandapam's premier fitness destination — delivering professional training,
+          modern equipment, and a supportive community. Your transformation starts here.
+        </p>
+        <div class="social-links">
+          <a class="social-link"
+             href="https://www.instagram.com/gym._.fitness007"
+             target="_blank" rel="noopener" title="Instagram">📸</a>
+          <a class="social-link"
+             href="https://www.facebook.com/"
+             target="_blank" rel="noopener" title="Facebook">📘</a>
+          <a class="social-link"
+             href="https://www.youtube.com/"
+             target="_blank" rel="noopener" title="YouTube">▶️</a>
+          <a class="social-link"
+             href="https://wa.me/918248940755"
+             target="_blank" rel="noopener" title="WhatsApp">💬</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#timings">Timings</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Programs</h4>
+        <ul class="footer-links">
+          <li><a href="#membership">Weight Training</a></li>
+          <li><a href="#membership">Cardio Fitness</a></li>
+          <li><a href="#membership">Yoga &amp; Flexibility</a></li>
+          <li><a href="#membership">Personal Training</a></li>
+          <li><a href="#membership">Diet Consultation</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li><a href="tel:+918248940755">📞 82489 40755</a></li>
+          <li><a href="https://www.instagram.com/gym._.fitness007" target="_blank">📸 @gym._.fitness007</a></li>
+          <li><a href="https://wa.me/918248940755">💬 WhatsApp Us</a></li>
+          <li><a href="https://maps.google.com/?q=Karumandapam+Tiruchirappalli" target="_blank">📍 Karumandapam, Trichy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 G Fitness, Tiruchirappalli. All Rights Reserved.</p>
+      <p style="color:rgba(136,136,136,0.6);font-size:0.78rem;">
+        Kannika Complex, Dindigul Main Road, Karumandapam, Trichy – 620 001
+      </p>
+    </div>
+  </div>
+</footer>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+<!-- Scroll Top -->
+<button class="scroll-top" title="Back to top">↑</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
